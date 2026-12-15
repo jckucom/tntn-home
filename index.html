@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ty 的主页 · 青春同行</title>
+<meta name="description" content="Ty 的个人主页：短视频《青春同行》、在线小工具和开源项目。">
+<style>
+  :root{
+    --green:#14532d; --green-light:#e8f3ec; --ink:#1c2420; --muted:#5b6b62;
+    --card:#ffffff; --bg:#f6f8f6; --line:#dde6df;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+  header{background:var(--green);color:#fff;padding:56px 20px 44px;text-align:center}
+  header h1{font-size:34px;letter-spacing:2px;margin-bottom:10px}
+  header p{opacity:.88;font-size:16px}
+  main{max-width:760px;margin:0 auto;padding:36px 20px 20px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px;margin-bottom:22px}
+  h2{font-size:20px;color:var(--green);margin-bottom:12px}
+  p{margin-bottom:10px}
+  .muted{color:var(--muted)}
+  ul{list-style:none}
+  li{padding:10px 0;border-bottom:1px solid var(--line)}
+  li:last-child{border-bottom:none}
+  li b{display:block;font-size:16px}
+  a{color:var(--green);text-decoration:none;font-weight:600}
+  a:hover{text-decoration:underline}
+  .tag{display:inline-block;background:var(--green-light);color:var(--green);border-radius:20px;padding:2px 12px;font-size:13px;margin:2px 4px 2px 0}
+  footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 20px 40px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Ty 的主页</h1>
+  <p>在湖南永州做短视频，也做一点实用的小工具</p>
+</header>
+<main>
+  <section>
+    <h2>关于我</h2>
+    <p>我是 Ty，住在湖南永州。2025 年起做短视频栏目《青春同行》，讲 16 到 24 岁年轻人第一次独立生活时没人教的那些事：租房、签合同、存钱、和朋友相处、把自己收拾干净。</p>
+    <p class="muted">没有真人出镜，卡通封面加旁白，一集一分半钟。看的人收藏和转发比点赞多，这正是我想要的。</p>
+    <div>
+      <span class="tag">短视频</span><span class="tag">社会防坑手册</span><span class="tag">一个人生活指南</span><span class="tag">开源小工具</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>《青春同行》</h2>
+    <p>五个合集轮流更新：社会防坑手册、一个人生活指南、慢慢变好看、好好相处、第一份工作。目前已更新三十多集，在小红书和快手同步发布。</p>
+    <ul>
+      <li><b>小红书 · 鹦鹉一家亲</b><span class="muted">主阵地，每晚更新一集</span></li>
+      <li><b>快手 · 糖醋鱼</b><span class="muted">同步镜像，方便不同平台的朋友看</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>我做的小工具</h2>
+    <ul>
+      <li>
+        <b><a href="https://qingchun.cv/">临时邮箱</a></b>
+        <span class="muted">自己搭的在线临时邮箱，自定义前缀、多个域名、验证码自动提取，邮件保留 24 小时。注册网站不想留真实邮箱时用它。</span>
+      </li>
+      <li>
+        <b><a href="https://github.com/jckucom/urnetwork-residential-guide">URnetwork 家宽节点指南</a></b>
+        <span class="muted">开源文档：怎么用 URnetwork 免费档拿到干净的住宅 IP 出口，含完整的验证标准和避坑记录。</span>
+      </li>
+      <li>
+        <b>抖音无水印 / IG无水印（安卓）</b>
+        <span class="muted">自己写的小应用，复制链接自动解析保存原画质视频到相册，不用登录、不用看广告。</span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>联系我</h2>
+    <p>邮箱：<a href="mailto:tntn1202@outlook.com">tntn1202@outlook.com</a></p>
+    <p class="muted">选题建议、工具问题，或者只是想聊聊年轻人第一次独立生活的难处，都可以写信。</p>
+  </section>
+</main>
+<footer>© 2026 Ty · 青春同行 · 本站为个人主页，内容持续更新中</footer>
+</body>
+</html>
